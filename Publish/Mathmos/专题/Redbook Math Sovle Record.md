@@ -18,7 +18,7 @@ $$
 
 ### 笔迹
 
-![[Redbook Math Sovle Record_20250310093700000-5.jpeg]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250310093700000-5.jpeg)
 
 # 2025.03.09
 
@@ -26,11 +26,11 @@ $$
 
 如图，在$Rt\triangle AOB$中，$\angle AOB=90\degree,OA=3,OB=4$，以点$O$为圆心，$2$为半径的圆与$OB$交于点$C$，过点$C$作$CD\perp OB$交$AB$于点$D$，点$P$是边$OA$上的动点. 当$PC+PD$最小时，$OP$的长为__________.
 
-![[Redbook Math Sovle Record_20250310081300000-11.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250310081300000-11.png)
 
 ## 解答
 
-![[Redbook Math Sovle Record_20250310084000000-5.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250310084000000-5.png)
 
 求$PC+PD$的最小值，**将军饮马，大致思路是利用对称，将2条线段分布在动点轨迹的两侧，然后化折为直，**如图，延长$CO$交圆$O$于点$E$，容易得到$PE=PC$，则$PC+PD=PE+PD$，点$P$在动，因此当$E,P,D$在一条直线上时，$PE+PD$最小**（两点之间，线段最短），**容易计算出$CO=OE=2,CD=\dfrac{1}{2}OA=\dfrac{3}{2}$，此时$OP=\dfrac{1}{2}CD=\dfrac{3}{4}$.**（三角形的中位线）.**
 
@@ -40,7 +40,7 @@ $$
 
 ### 笔迹
 
-![[Redbook Math Sovle Record_20250310093800000-5.jpeg]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250310093800000-5.jpeg)
 
 ## 题目3（小红薯6622C1A9）
 
@@ -51,10 +51,10 @@ $$
 因为题目中没有说$\triangle BEF$中哪个是直角，因此要考虑三个角都是直角的可能，但是$\angle EBF<\angle EBC<90\degree$，因此有$\angle BEF=90\degree$或者$\angle BFE=90\degree$两种情况：
 
 <!-- Column 1 -->
-![[Redbook Math Sovle Record_20250310081300000-12.png|\angle BEF=90\degree]]
+![\angle BEF=90\degree](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250310081300000-12.png)
 
 <!-- Column 2 -->
-![[Redbook Math Sovle Record_20250310081300000-13.png|\angle BFE=90\degree]]
+![\angle BFE=90\degree](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250310081300000-13.png)
 
 当$\angle BEF=90\degree$时，可以考虑
 
@@ -86,7 +86,7 @@ $$
 
 ### 笔迹
 
-![[Redbook Math Sovle Record_20250310094900000-5.jpeg]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250310094900000-5.jpeg)
 
 # 2025.03.10
 
@@ -110,13 +110,13 @@ $$
 
 ### 笔迹
 
-![[Redbook Math Sovle Record_20250311085500000-5.jpeg]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250311085500000-5.jpeg)
 
 ## 题目5**（深冬那抹绿）**
 
 如图，$\odot O$的半径是$1$，锐角三角形$ABC$内接于$\odot O$，$BD\perp AC$于点$D$，$OM\perp AB$于点$M$，则$\sin \angle CBD$等于(        )
 
-![[Redbook Math Sovle Record_20250311090800000-8.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250311090800000-8.png)
 
 ## 解答
 
@@ -124,7 +124,7 @@ $$
 
 则$\sin \angle CBD=\sin \angle OAM=\dfrac{OM}{OA}=OM$，半径为$OA=1$.
 
-![[Redbook Math Sovle Record_20250311090800000-9.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250311090800000-9.png)
 
 ### 知识点
 
@@ -146,7 +146,7 @@ $$
 
 ### 常见数字的幂（需要熟记）
 
-![[Redbook Math Sovle Record_20250312082300000-5.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250312082300000-5.png)
 
 ## 题目7（可可）
 
@@ -157,16 +157,16 @@ $$
 （2）如图2，若$P$为线段$BC$上一点，过点$P$作$PE\perp y$轴，垂足为$E$，作$PF\perp x$轴，垂足为$F$，连接$EF$，求$EF$的最小值.
 
 <!-- Column 1 -->
-![[Redbook Math Sovle Record_20250312155100000-9.png|图1]]
+![图1](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250312155100000-9.png)
 
 <!-- Column 2 -->
-![[Redbook Math Sovle Record_20250312155100000-10.png|图2]]
+![图2](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250312155100000-10.png)
 
 ## 解答
 
 （1）容易计算，$A(-1,0),B(4,0),C(0,2)$，注意到，点P在对称轴上，则$PA=PB$，当$P,C,B$在一条直线上时，$PA+PC=PB+PC$取得最小值，如图3.最小值为$BC=\sqrt{4^2+2^2}=2\sqrt{5}$.
 
-![[Redbook Math Sovle Record_20250312171600000-4.png|图3]]
+![图3](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250312171600000-4.png)
 
 （2）注意到，直线$BC$的解析式为$y=-\dfrac{1}{2}x+2$，设$P$点的坐标为$(m,-\dfrac{1}{2}m+2)$，则$E(0,-\dfrac{1}{2}m+2),F(m,0)$，根据两点间的距离公式
 
@@ -176,7 +176,7 @@ $$
 
 当$m=\dfrac{4}{5}$时，$EF^2$取得最小值$\dfrac{16}{5}$.
 
-![[Redbook Math Sovle Record_20250312155100000-10.png|图2]]
+![图2](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250312155100000-10.png)
 
 ### 知识点
 
@@ -197,13 +197,13 @@ $$
 
 （3）当点$P$在线段$OC$上运动，且$\angle OEF=45\degree$时，请在备用图中画出图形并直接写出线段$CF,AE,OE$的关系.
 
-![[Redbook Math Sovle Record_20250317111400000-1.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250317111400000-1.png)
 
 ## 解答
 
 （2）连接$OE,OF$，并延长$EO$交$CF$于点$G$，如图1
 
-![[Redbook Math Sovle Record_20250317111700000-4.png|图1]]
+![图1](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250317111700000-4.png)
 
 注意到$\angle OEA=90\degree +\angle OEF=\angle EFG+\angle OEF=\angle CGO$，且$OC=OA,\angle EOA=\angle GOC$，则有
 
@@ -213,7 +213,7 @@ $\triangle OEA\cong \triangle OGC$，则$OE=OG$.
 
 （3）当点$P$在$OC$上时，按照（2）中的方法（延长$EO$交$CF$于点$G$），依然可以证明$OE=OF$，当$\angle OEF=45\degree$时，$\triangle EOF$为等腰直角三角形，$\angle EOF=90\degree$，延长$FO$交$AE$于点$H$，如图2，
 
-![[Redbook Math Sovle Record_20250317111800000-4.png|图2]]
+![图2](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250317111800000-4.png)
 
 容易证明$\triangle COF\cong \triangle AOH$，则$CF=AH$，且$\triangle EOH$为等腰直角三角形，即$EH=\sqrt{2}OE$，则
 
@@ -227,7 +227,7 @@ $$
 
 ### 笔迹
 
-![[Redbook Math Sovle Record_20250313085800000-4.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250313085800000-4.png)
 
 # 2025.03.14
 
@@ -272,7 +272,7 @@ $$
 
 当$m>0$，即开口向上时，因为函数必过$M,C$两点，且抛物线顶点在矩形的边上，则只有$M$点为顶点时，符合题意，如图，得
 
-![[Redbook Math Sovle Record_20250317161300000-8.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250317161300000-8.png)
 
 $$
 \begin{align}
@@ -289,7 +289,7 @@ $$
 
 则可以得
 
-![[Redbook Math Sovle Record_20250317161300000-9.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250317161300000-9.png)
 
 $$
 \begin{align}
@@ -306,7 +306,7 @@ $$
 
 ### 笔迹
 
-![[Redbook Math Sovle Record_20250317145500000-4.jpeg]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250317145500000-4.jpeg)
 
 ## 题目10（天天）
 
@@ -320,7 +320,7 @@ $$
 
 ②在运动过程中，记$\triangle PEF$与四边形$ABCD$的重叠部分的面积为$S$，请直接写出$S$关于$t$的函数表达式.
 
-![[Redbook Math Sovle Record_20250317151000000-4.png|图1]]
+![图1](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250317151000000-4.png)
 
 ## 解答
 
@@ -341,10 +341,10 @@ $$
 解得$t=\dfrac{17}{4}$.
 
 <!-- Column 1 -->
-![[Redbook Math Sovle Record_20250317151200000-4.png|图2]]
+![图2](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250317151200000-4.png)
 
 <!-- Column 2 -->
-![[Redbook Math Sovle Record_20250317170300000-4.png|图3]]
+![图3](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250317170300000-4.png)
 
 （2）对折后，点$P$落在$CB$的延长线上，如图3，
 
@@ -355,10 +355,10 @@ $$
 $\angle AFP=90\degree$.
 
 <!-- Column 1 -->
-![[Redbook Math Sovle Record_20250317151800000-4.png|图3]]
+![图3](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250317151800000-4.png)
 
 <!-- Column 2 -->
-![[Redbook Math Sovle Record_20250318151600000-4.png|图4]]
+![图4](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250318151600000-4.png)
 
 则$FP=AF=t$，又由$\tan \angle FBP=\dfrac{1}{2}$，得$BF=2FP=2t$，得
 
@@ -371,13 +371,13 @@ $$
 （3）对折后，$\triangle PFE$与四边形$ABCD$重叠的面积，大致分析可以得到如下图三种状态
 
 <!-- Column 1 -->
-![[Redbook Math Sovle Record_20250318152700000-4.png|A]]
+![A](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250318152700000-4.png)
 
 <!-- Column 2 -->
-![[Redbook Math Sovle Record_20250318152600000-4.png|B]]
+![B](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250318152600000-4.png)
 
 <!-- Column 3 -->
-![[Redbook Math Sovle Record_20250317153700000-12.png|C]]
+![C](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250317153700000-12.png)
 
 **情况A：**
 
@@ -398,10 +398,10 @@ $EH=FH=4,AH=t+4,HB=t-4$，代入得$t=4\sqrt{2}$.
 此时的面积$S_{\triangle EFB}=\dfrac{1}{2}\cdot FB\cdot 4=\dfrac{1}{2}\cdot (8-t)\cdot 4=16-2t$.
 
 <!-- Column 1 -->
-![[Redbook Math Sovle Record_20250317153600000-4.png|B]]
+![B](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250317153600000-4.png)
 
 <!-- Column 2 -->
-![[Redbook Math Sovle Record_20250317153700000-13.png|B]]
+![B](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250317153700000-13.png)
 
 **情况C：**
 
@@ -439,10 +439,10 @@ $S=S_{\triangle EFH}-S_{\triangle EGH}-S_{\triangle BGI}=8-\dfrac{32}{t+4}-\dfra
 
 
 <!-- Column 1 -->
-![[Redbook Math Sovle Record_20250317153700000-12.png|C]]
+![C](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250317153700000-12.png)
 
 <!-- Column 2 -->
-![[Redbook Math Sovle Record_20250317153700000-14.png|C]]
+![C](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250317153700000-14.png)
 
 综上，
 
@@ -462,7 +462,7 @@ $$
 
 国际港务区计划将一块四边形空地开发为小型公园，空地的示意图如图所示，其中$AB=AD,\angle BAD=\angle BCD=90\degree,\angle ADC=60\degree,BC=100 m$.现计划将点$A$处设置为公园的入口，在$CD$边上设置一个出口$M$，并修建一条贯穿整个公园的小路$AM$. 根据规划，要求小路$AM$将整个公园分成两块面积相同和周长相同的区域（$\triangle AMD$与四边形$ABCM$的周长和面积都相同），施工队能否按照规划修建出这条小路？若能，请求出$CM$的长度；若不能，请说明理由.（小路的宽度忽略不计）
 
-![[Redbook Math Sovle Record_20250320094600000-4.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250320094600000-4.png)
 
 ## 解答
 
@@ -488,7 +488,7 @@ $CM=50\sqrt{3}+50$.
 
 **(此题解法为群友学海无涯提供）**
 
-![[Redbook Math Sovle Record_20250320141100000-4.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250320141100000-4.png)
 
 ### 知识点
 
@@ -498,7 +498,7 @@ $CM=50\sqrt{3}+50$.
 
 （此笔迹是群友**学海无涯**分享）
 
-![[Redbook Math Sovle Record_20250320143400000-4.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250320143400000-4.png)
 
 # 2025.03.18
 
@@ -516,7 +516,7 @@ $CM=50\sqrt{3}+50$.
 
 ### 笔迹
 
-![[Redbook Math Sovle Record_20250320144000000-4.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250320144000000-4.png)
 
 # 2023.03.19
 
@@ -524,7 +524,7 @@ $CM=50\sqrt{3}+50$.
 
 如图，在平行四边形$ABCD$中，$AE,CF$分别平分$\angle BAD,\angle BCD$交$BC$于$E$，交$AD$于$F$，$AE=AF$若$\angle ABC=60\degree$，且$\triangle ABE$的面积为$4\sqrt{3}$，求$AB$与$CD$的距离.
 
-![[Redbook Math Sovle Record_20250320145200000-4.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250320145200000-4.png)
 
 ## 解答
 
@@ -542,13 +542,13 @@ $S_{\triangle ABE}=\dfrac{\sqrt{3}}{4}AB^2=4\sqrt{3}$，则$AB=4$，容易证明
 
 $Rt\triangle ABC$中，$\angle ACB=90\degree,AC=8,BC=6,$ 点$E$和点$F$是$AB$上的动点且$AE=BF$，求$CE+CF$的最小值.
 
-![[Redbook Math Sovle Record_20250328150500000-5.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250328150500000-5.png)
 
 ## 解答
 
 根据$AE=BF$，构造全等三角形，从而将$CE$与$CF$拼接为一条折线，作$AG\parallel BC$，使得$AG=BC$，如图，容易证明$\triangle AEG\cong \triangle BFC$，则$CE+CF=CE+EG$，因为$C,G$为定点而$E$为动点，因此当$C,E,G$在一条直线上时，$CE+CF$最小，即图中红色辅助线，容易计算得$CG=10$.
 
-![[Redbook Math Sovle Record_20250328150700000-4.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250328150700000-4.png)
 
 ### 知识点
 
@@ -556,7 +556,7 @@ $Rt\triangle ABC$中，$\angle ACB=90\degree,AC=8,BC=6,$ 点$E$和点$F$是$AB$�
 
 ### 笔迹
 
-![[Redbook Math Sovle Record_20250328151200000-4.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250328151200000-4.png)
 
 ## 题目15（TVTtii）
 
@@ -576,7 +576,7 @@ $Rt\triangle ABC$中，$\angle ACB=90\degree,AC=8,BC=6,$ 点$E$和点$F$是$AB$�
 
 四边形$ABCD$为矩形，$\angle AMD=2\angle BAN$，点$N$为$BC$的中点，$AN=6,AM=8$，求$AD$的长.
 
-![[Redbook Math Sovle Record_20250326211600000-4.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250326211600000-4.png)
 
 ## 解答
 
@@ -584,7 +584,7 @@ $Rt\triangle ABC$中，$\angle ACB=90\degree,AC=8,BC=6,$ 点$E$和点$F$是$AB$�
 
 因为$AN=6,AM=8$，可得$GN=2\sqrt{7}$，由等面积法可得$BN=\dfrac{3\sqrt{7}}{2}$，则$AD=3\sqrt{7}$.
 
-![[Redbook Math Sovle Record_20250326211700000-4.png]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250326211700000-4.png)
 
 ### 知识点
 
@@ -592,7 +592,7 @@ $Rt\triangle ABC$中，$\angle ACB=90\degree,AC=8,BC=6,$ 点$E$和点$F$是$AB$�
 
 ### 笔迹
 
-![[Redbook Math Sovle Record_20250326212900000-4.jpg]]
+![](../../../Attachments/Images/Redbook%20Math%20Sovle%20Record_20250326212900000-4.jpg)
 
 # 2025.03.27
 
