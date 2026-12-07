@@ -1,0 +1,239 @@
+{
+  "main": {
+    "id": "6947f8a730bbfc51",
+    "type": "split",
+    "children": [
+      {
+        "id": "10b8e44bff91ee4d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "09392dcbb19776ec",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "mybase/编程/链接/订阅与规则集.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "订阅与规则集"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "df579b947512c99f",
+    "type": "split",
+    "children": [
+      {
+        "id": "11ae318e9599328b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "503e141fd2a18a5d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "b73c7bf5f5a076d1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "c47c0ed2126d4e12",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 297.5
+  },
+  "right": {
+    "id": "c28f8a16365b58f4",
+    "type": "split",
+    "children": [
+      {
+        "id": "2f2b4ba4fccfba61",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6e3b261c9eb22731",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "mybase/工具/计算机底层运行与软硬件交互原理笔记.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "6361e5045b6fcd6a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "mybase/编程/链接/订阅与规则集.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "a3f20221d5acb801",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "10a1773cb90e219a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "mybase/工具/计算机底层运行与软硬件交互原理笔记.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "cfefe64879cae979",
+            "type": "leaf",
+            "state": {
+              "type": "smart-env-status-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "smart-env-status-view"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "quartz-syncer:Quartz Syncer Publication Center": false,
+      "obsidian-importer:导入笔记": false,
+      "smart-connections:Smart Connections: Open random connection": false,
+      "smart-connections:Smart Connections: Open connections view": false,
+      "smart-connections:Toggle Footer Connections": false
+    }
+  },
+  "active": "09392dcbb19776ec",
+  "lastOpenFiles": [
+    "Publish/Eden's Blog/阿瓦隆游戏规则介绍.md",
+    "mybase/数学/为什么 1 到 6 除以 7 的循环节永远是 142857 的不同排列？.md",
+    "Journey/2024-09-04.md",
+    "Journey/2024-09-05.md",
+    "mybase/编程/链接/订阅与规则集.md",
+    "mybase/编程/AI/创作/故事情节.md",
+    "mybase/数学/因式分解全攻略.md",
+    "mybase/数学/涨幅与降幅的思考.md",
+    "Publish/Mathmos/专题/含参函数的进阶之路.md",
+    "mybase/数学/格尔丰德-施奈德定理 (Gelfond-Schneider Theorem).md",
+    "mybase/数学/根号的演变.md",
+    "Publish/Mathmos/专题/2019年广州中考23题的16种解法.md",
+    "Journey/2026-11-30.md",
+    "Journey/2026-12-01.md",
+    "Journey/2026-11-27.md",
+    "Publish/Eden's Blog/意外绞刑悖论背后的哲思.md",
+    "Publish/Mathmos/专题/🏷️二次函数对称变换与交点问题.md",
+    "Publish/Eden's Blog/站在西湖边望向狮子林，不慎掉入上海.md",
+    "Publish/Eden's Blog/在记忆中永恒.md",
+    "Publish/Eden's Blog/一路向西.md",
+    "Publish/Eden's Blog/山城和蓉城的过往.md",
+    "Publish/Eden's Blog/摩星岭在夏日重现.md",
+    "Publish/Eden's Blog/雕刻宸悦路汉堡王的时光.md",
+    "Publish/Eden's Blog/毕业年级教师与学生的“煽情”.md",
+    "Publish/Eden's Blog/《皇帝的新装》中背后的数学逻辑.md",
+    "Publish/Mathmos/专题/海珠区期末数学压轴题分析.md",
+    "Publish/Eden's Blog/Blog Database/Blog Database.base",
+    "Attachments/Images/山城和蓉城的过往_20261201115052437-1.jpeg",
+    "Attachments/Images/山城和蓉城的过往_20240626192400000-32.jpeg",
+    "Attachments/Images/山城和蓉城的过往_20240626192400000-31.jpeg",
+    "Attachments/Images/山城和蓉城的过往_20240626192400000-30.jpeg",
+    "Attachments/Images/山城和蓉城的过往_20240626192400000-29.jpeg",
+    "Attachments/Images/山城和蓉城的过往_20240626192400000-28.jpeg",
+    "Attachments/Images/山城和蓉城的过往_20240626192400000-6.png",
+    "Attachments/Images/山城和蓉城的过往_20240626192400000-5.png",
+    "Attachments/Images/山城和蓉城的过往_20240626192400000-4.png",
+    "Attachments/Images/山城和蓉城的过往_20240626192400000.png",
+    "Publish/Eden's Blog/Blog Database",
+    "mybase/数学/Eden’s Blog",
+    "Attachments/Untitled.mp4",
+    "Attachments/20230717_054615000_iOS.mov",
+    "Attachments/20230716_100618000_iOS.mp4",
+    "Attachments/Images/一路向西_20240626192400000-6.heic",
+    "Attachments/Images/一路向西_20240626192400000-5.heic",
+    "Attachments/Images/一路向西_20240626192400000-4.heic",
+    "Attachments/Images/一路向西_20240626192400000.heic",
+    "未命名.canvas"
+  ]
+}

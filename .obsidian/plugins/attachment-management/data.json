@@ -1,0 +1,41 @@
+{
+  "attachPath": {
+    "attachmentRoot": "Attachments",
+    "saveAttE": "obsFolder",
+    "attachmentPath": "Images",
+    "attachFormat": "${notename}_${date}",
+    "type": "GLOBAL",
+    "extensionOverride": [
+      {
+        "extension": "pdf",
+        "attachmentRoot": "",
+        "saveAttE": "obsFolder",
+        "attachmentPath": "pdf",
+        "attachFormat": "${notename}_${date}"
+      },
+      {
+        "extension": "docx?|xlsx?|pptx?|zip|rar|7z|csv|txt|mp3|m4a|mp4",
+        "attachmentRoot": "Attachments",
+        "saveAttE": "obsFolder",
+        "attachmentPath": "Others",
+        "attachFormat": "${notename}_${date}"
+      },
+      {
+        "extension": "png|PNG|jpe?g|JPE?G|gif|GIF|webp|WEBP|svg|bmp|heic|HEIC",
+        "attachmentRoot": "Attachments",
+        "saveAttE": "obsFolder",
+        "attachmentPath": "Images",
+        "attachFormat": "${notename}_${date}"
+      }
+    ]
+  },
+  "dateFormat": "YYYYMMDDHHmmssSSS",
+  "excludeExtensionPattern": "",
+  "autoRenameAttachment": true,
+  "excludedPaths": "",
+  "excludePathsArray": [],
+  "excludeSubpaths": false,
+  "originalNameStorage": [],
+  "overridePath": {},
+  "disableNotification": false
+}

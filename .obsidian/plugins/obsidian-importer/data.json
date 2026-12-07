@@ -1,0 +1,37 @@
+{
+  "secrets": {
+    "notion-api": "obsidian"
+  },
+  "outputLocations": {},
+  "outputSettings": {
+    "notion": {
+      "folder": "mybase/数学",
+      "attachments": {
+        "mode": "folder",
+        "path": "附件"
+      },
+      "duplicates": "update",
+      "saveSourceId": true,
+      "idProperty": "notion-id",
+      "template": "",
+      "titleTemplate": "{{title}}"
+    },
+    "notion-api": {
+      "folder": "mybase/数学",
+      "attachments": {
+        "mode": "folder",
+        "path": "Attachments"
+      },
+      "duplicates": "skip",
+      "saveSourceId": false,
+      "idProperty": "notion-id",
+      "template": "",
+      "titleTemplate": "{{title}}"
+    }
+  },
+  "onenoteAttachments": {},
+  "sourceFolders": {
+    "notion": "D:\\下载"
+  },
+  "lastSourceFolder": "D:\\下载"
+}

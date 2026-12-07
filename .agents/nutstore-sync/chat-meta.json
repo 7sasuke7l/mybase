@@ -1,0 +1,19 @@
+{
+  "activeSessionId": "session_boa-shown-block",
+  "orderedSessionIds": [
+    "session_boa-shown-block",
+    "session_screen-flat-elder"
+  ],
+  "sessions": {
+    "session_boa-shown-block": {
+      "title": "新对话",
+      "createdAt": 1788094894775,
+      "updatedAt": 1788094894775
+    },
+    "session_screen-flat-elder": {
+      "title": "新对话",
+      "createdAt": 1787892693773,
+      "updatedAt": 1787892693773
+    }
+  }
+}
